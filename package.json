@@ -1,0 +1,8 @@
+{
+  "name": "mech-ben-website",
+  "version": "1.0.0",
+  "description": "机电BEN道 - 个人网站",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}

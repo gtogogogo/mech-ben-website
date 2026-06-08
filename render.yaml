@@ -1,0 +1,5 @@
+services:
+  - type: static_site
+    name: mech-ben-website
+    buildCommand: "" # No build needed for static site
+    staticPublishPath: .
